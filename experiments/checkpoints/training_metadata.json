@@ -1,0 +1,125 @@
+{
+  "training_date": "2025-11-23T20:22:15.772359",
+  "dataset_hash": "7889d9d0beb7dd1ccc58da99f72763f16afb259b5dbbaa086f8195366ff66137",
+  "config": {
+    "seed": 42,
+    "data": {
+      "path": "../data/diabetes_data_upload.csv",
+      "test_size": 0.15,
+      "val_size": 0.15
+    },
+    "preprocess": {
+      "missing_strategy": "median",
+      "scaling": "minmax"
+    },
+    "rbm": {
+      "layer_sizes": [
+        128,
+        64
+      ],
+      "cd_k": 1,
+      "learning_rate": 0.01,
+      "epochs": 50,
+      "batch_size": 32,
+      "momentum": 0.5,
+      "weight_decay": 0.0001
+    },
+    "dbn": {
+      "hidden_sizes": [
+        128,
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "attention_dim": 64
+    },
+    "gan": {
+      "latent_dim": 32,
+      "generator_dims": [
+        128,
+        256
+      ],
+      "discriminator_dims": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "lr": 0.0002,
+      "beta1": 0.5,
+      "augment_ratio": 1.0,
+      "gradient_penalty_lambda": 10
+    },
+    "train": {
+      "epochs_finetune": 100,
+      "batch_size": 128,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "early_stopping_patience": 15,
+      "scheduler_patience": 5,
+      "scheduler_factor": 0.5
+    },
+    "hybrid_loss": {
+      "alpha": 0.5,
+      "focal_gamma": 2.0
+    },
+    "thresholds": {
+      "decision_threshold": 0.5,
+      "high_risk_threshold": 0.5
+    },
+    "paths": {
+      "checkpoint_dir": "../experiments/checkpoints",
+      "scaler_dir": "../experiments/scalers",
+      "augmented_dir": "../experiments/augmented",
+      "log_dir": "../experiments/logs"
+    }
+  },
+  "data_metadata": {
+    "n_features": 16,
+    "n_train": 364,
+    "n_val": 78,
+    "n_test": 78,
+    "class_distribution_train": {
+      "positive": 224,
+      "negative": 140
+    },
+    "feature_names": [
+      "Age",
+      "Gender",
+      "Polyuria",
+      "Polydipsia",
+      "sudden weight loss",
+      "weakness",
+      "Polyphagia",
+      "Genital thrush",
+      "visual blurring",
+      "Itching",
+      "Irritability",
+      "delayed healing",
+      "partial paresis",
+      "muscle stiffness",
+      "Alopecia",
+      "Obesity"
+    ],
+    "scaler_type": "minmax"
+  },
+  "best_val_f1": 0.923076923076923,
+  "test_metrics": {
+    "precision": 1.0,
+    "recall": 0.8125,
+    "f1": 0.896551724137931,
+    "auc": 0.9618055555555556,
+    "confusion_matrix": [
+      [
+        30,
+        0
+      ],
+      [
+        9,
+        39
+      ]
+    ]
+  },
+  "total_epochs": 24,
+  "device": "cpu"
+}

@@ -1,0 +1,58 @@
+seed: 42
+
+data:
+  path: "../data/diabetes_data_upload.csv"
+  test_size: 0.15
+  val_size: 0.15
+  
+preprocess:
+  missing_strategy: "median"
+  scaling: "minmax"
+
+rbm:
+  layer_sizes: [128, 64]
+  cd_k: 1
+  learning_rate: 0.01
+  epochs: 5  # Reduced from 50 for quick test
+  batch_size: 32
+  momentum: 0.5
+  weight_decay: 0.0001
+
+dbn:
+  hidden_sizes: [128, 64, 32]
+  dropout: 0.3
+  attention_dim: 64
+  
+gan:
+  latent_dim: 32
+  generator_dims: [128, 256]
+  discriminator_dims: [256, 128]
+  epochs: 20  # Reduced from 200 for quick test
+  batch_size: 64
+  lr: 0.0002
+  beta1: 0.5
+  augment_ratio: 1.0
+  gradient_penalty_lambda: 10
+
+train:
+  epochs_finetune: 20  # Reduced from 100 for quick test
+  batch_size: 128
+  lr: 0.0001
+  weight_decay: 0.00001
+  early_stopping_patience: 5
+  scheduler_patience: 3
+  scheduler_factor: 0.5
+
+hybrid_loss:
+  alpha: 0.5
+  focal_gamma: 2.0
+
+thresholds:
+  decision_threshold: 0.5
+  high_risk_threshold: 0.5
+
+paths:
+  checkpoint_dir: "../experiments/checkpoints"
+  scaler_dir: "../experiments/scalers"
+  augmented_dir: "../experiments/augmented"
+  log_dir: "../experiments/logs"

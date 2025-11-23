@@ -1,0 +1,134 @@
+{
+  "HIGH_RISK": {
+    "title": "High Diabetes Risk Detected",
+    "summary": "Your results indicate elevated risk for diabetes. Immediate lifestyle modifications and medical consultation are recommended.",
+    "urgency": "high",
+    "short_checklist": [
+      "Schedule a fasting blood glucose and HbA1c test within 2 weeks",
+      "Reduce sugary beverages and refined carbohydrates; prioritize whole grains and vegetables",
+      "Aim for 30 minutes of brisk walking 5 times per week and 2 resistance training sessions",
+      "If overweight, target 5-10% body weight reduction through diet and exercise",
+      "Seek immediate medical advice if symptomatic (excessive thirst, frequent urination, fatigue)"
+    ],
+    "detail": {
+      "medical_tests": [
+        "Fasting blood glucose test",
+        "HbA1c (glycated hemoglobin) test",
+        "Lipid panel (cholesterol and triglycerides)",
+        "Blood pressure monitoring",
+        "Kidney function tests"
+      ],
+      "diet_guidelines": {
+        "foods_to_avoid": [
+          "Sugary beverages (soda, sweetened juices, energy drinks)",
+          "Refined carbohydrates (white bread, white rice, pastries)",
+          "Processed and fried foods",
+          "High-fat dairy products",
+          "Red and processed meats"
+        ],
+        "foods_to_include": [
+          "Whole grains (brown rice, quinoa, oats, whole wheat)",
+          "Leafy green vegetables (spinach, kale, broccoli)",
+          "Lean proteins (chicken, fish, legumes, tofu)",
+          "Healthy fats (avocado, nuts, olive oil)",
+          "Fiber-rich foods (beans, lentils, vegetables)"
+        ],
+        "sample_meals": {
+          "breakfast": "Steel-cut oatmeal with berries, almonds, and a sprinkle of cinnamon",
+          "mid_morning_snack": "Greek yogurt (unsweetened) with walnuts",
+          "lunch": "Grilled chicken salad with mixed greens, cherry tomatoes, cucumbers, and olive oil dressing",
+          "afternoon_snack": "Carrot sticks with hummus",
+          "dinner": "Baked salmon with quinoa and roasted vegetables (broccoli, bell peppers)",
+          "evening": "Small handful of almonds or herbal tea"
+        }
+      },
+      "exercise_plan": {
+        "cardio": "30 minutes of brisk walking, cycling, or swimming 5 times per week",
+        "strength_training": "2 sessions per week (bodyweight exercises, resistance bands, or weights)",
+        "flexibility": "Daily stretching or yoga for 10-15 minutes",
+        "daily_tips": [
+          "Take the stairs instead of the elevator",
+          "Park farther away to increase walking",
+          "Stand and move every 30 minutes if desk-bound",
+          "Consider a walking meeting or phone call"
+        ]
+      },
+      "lifestyle_changes": [
+        "Manage stress through meditation, deep breathing, or mindfulness practices",
+        "Ensure 7-8 hours of quality sleep per night",
+        "Monitor blood sugar levels if advised by your healthcare provider",
+        "Stay hydrated (aim for 8 glasses of water daily)",
+        "Limit alcohol consumption",
+        "Quit smoking if applicable",
+        "Keep a food and activity journal"
+      ],
+      "weight_management": {
+        "goal": "Lose 5-10% of current body weight over 3-6 months",
+        "approach": "Combine calorie reduction (500-750 cal/day deficit) with increased physical activity",
+        "tracking": "Monitor weight weekly and measurements monthly"
+      },
+      "when_to_seek_help": [
+        "Excessive thirst and frequent urination",
+        "Unexplained weight loss",
+        "Extreme fatigue",
+        "Blurred vision",
+        "Slow-healing wounds or frequent infections",
+        "Tingling or numbness in hands or feet"
+      ]
+    }
+  },
+  "LOW_RISK": {
+    "title": "Low Diabetes Risk - Maintenance Recommended",
+    "summary": "Your results indicate low current risk for diabetes. Continue healthy habits and maintain regular screening.",
+    "urgency": "low",
+    "short_checklist": [
+      "Continue regular health screening every 1-3 years depending on age and family history",
+      "Maintain a balanced diet with lean protein, fiber-rich carbohydrates, and vegetables",
+      "Keep physically active with 150 minutes of moderate aerobic activity per week",
+      "Monitor weight and avoid significant weight gain",
+      "Stay informed about diabetes risk factors and symptoms"
+    ],
+    "detail": {
+      "prevention_tips": [
+        "Annual comprehensive health check-up",
+        "Monitor family history and inform healthcare provider",
+        "Maintain healthy body weight (BMI 18.5-24.9)",
+        "Regular blood pressure and cholesterol checks",
+        "Stay up-to-date with health screenings"
+      ],
+      "diet_maintenance": {
+        "principles": "Balanced nutrition with variety, moderation, and consistency",
+        "macronutrient_balance": "45-65% carbs (complex), 20-35% fat (healthy), 10-35% protein",
+        "sample_day": {
+          "breakfast": "Whole grain toast with avocado and poached egg",
+          "lunch": "Mediterranean bowl with chickpeas, vegetables, and olive oil",
+          "dinner": "Stir-fried tofu or chicken with brown rice and mixed vegetables",
+          "snacks": "Fresh fruit, nuts, or vegetable sticks"
+        }
+      },
+      "exercise_maintenance": {
+        "weekly_goal": "150 minutes moderate aerobic activity PLUS 2 strength training sessions",
+        "examples": [
+          "Brisk walking, jogging, or cycling",
+          "Swimming or water aerobics",
+          "Dancing or group fitness classes",
+          "Yoga or Pilates",
+          "Recreational sports (tennis, basketball)"
+        ]
+      },
+      "lifestyle_habits": [
+        "Maintain consistent sleep schedule (7-9 hours nightly)",
+        "Practice stress management techniques",
+        "Limit alcohol to moderate levels (if consumed)",
+        "Avoid smoking and secondhand smoke",
+        "Stay socially connected and mentally active"
+      ],
+      "screening_schedule": {
+        "under_35": "Every 3 years if no risk factors",
+        "35_to_44": "Every 2-3 years",
+        "45_and_above": "Every 1-2 years",
+        "with_risk_factors": "Annually or as advised by healthcare provider"
+      }
+    }
+  }
+}
