@@ -1,133 +1,428 @@
 {
-  "HIGH_RISK": {
-    "title": "High Diabetes Risk Detected",
-    "summary": "Your results indicate elevated risk for diabetes. Immediate lifestyle modifications and medical consultation are recommended.",
-    "urgency": "high",
+  "VERY_LOW_RISK": {
+    "title": "Excellent Health Profile - Very Low Diabetes Risk",
+    "summary": "Your results show minimal risk indicators for diabetes. Continue maintaining your healthy lifestyle to keep your risk low for the long term.",
+    "urgency": "minimal",
     "short_checklist": [
-      "Schedule a fasting blood glucose and HbA1c test within 2 weeks",
-      "Reduce sugary beverages and refined carbohydrates; prioritize whole grains and vegetables",
-      "Aim for 30 minutes of brisk walking 5 times per week and 2 resistance training sessions",
-      "If overweight, target 5-10% body weight reduction through diet and exercise",
-      "Seek immediate medical advice if symptomatic (excessive thirst, frequent urination, fatigue)"
+      "Continue regular health screenings every 3 years as recommended by WHO guidelines",
+      "Maintain your current balanced diet with emphasis on whole foods",
+      "Keep up with your current physical activity level (aim for 150+ minutes weekly)",
+      "Stay informed about diabetes risk factors and family history",
+      "Focus on maintaining current healthy weight (BMI 18.5-24.9)"
     ],
     "detail": {
       "medical_tests": [
-        "Fasting blood glucose test",
-        "HbA1c (glycated hemoglobin) test",
-        "Lipid panel (cholesterol and triglycerides)",
-        "Blood pressure monitoring",
-        "Kidney function tests"
+        "Routine fasting blood glucose every 3 years (ADA recommendation for adults without risk factors)",
+        "Annual comprehensive metabolic panel during regular check-ups",
+        "Blood pressure monitoring at each healthcare visit",
+        "Cholesterol screening every 4-6 years for adults 20+ years"
       ],
       "diet_guidelines": {
-        "foods_to_avoid": [
-          "Sugary beverages (soda, sweetened juices, energy drinks)",
-          "Refined carbohydrates (white bread, white rice, pastries)",
-          "Processed and fried foods",
-          "High-fat dairy products",
-          "Red and processed meats"
+        "foods_to_maintain": [
+          "Colorful vegetables and fruits (5+ servings daily)",
+          "Whole grains (oats, quinoa, brown rice, whole wheat)",
+          "Lean proteins (fish, poultry, legumes, tofu)",
+          "Healthy fats (olive oil, avocados, nuts, seeds)",
+          "Adequate fiber intake (25-30g daily)"
         ],
-        "foods_to_include": [
-          "Whole grains (brown rice, quinoa, oats, whole wheat)",
-          "Leafy green vegetables (spinach, kale, broccoli)",
-          "Lean proteins (chicken, fish, legumes, tofu)",
-          "Healthy fats (avocado, nuts, olive oil)",
-          "Fiber-rich foods (beans, lentils, vegetables)"
+        "prevention_focus": [
+          "Continue limiting added sugars to less than 10% of daily calories",
+          "Maintain moderate portion sizes",
+          "Keep processed food consumption low",
+          "Stay well-hydrated with water as primary beverage"
         ],
         "sample_meals": {
-          "breakfast": "Steel-cut oatmeal with berries, almonds, and a sprinkle of cinnamon",
-          "mid_morning_snack": "Greek yogurt (unsweetened) with walnuts",
-          "lunch": "Grilled chicken salad with mixed greens, cherry tomatoes, cucumbers, and olive oil dressing",
-          "afternoon_snack": "Carrot sticks with hummus",
-          "dinner": "Baked salmon with quinoa and roasted vegetables (broccoli, bell peppers)",
-          "evening": "Small handful of almonds or herbal tea"
+          "breakfast": "Greek yogurt parfait with fresh berries, granola, and chia seeds",
+          "lunch": "Mediterranean wrap with grilled vegetables, hummus, and feta cheese",
+          "dinner": "Grilled fish with roasted sweet potato and steamed broccoli",
+          "snacks": "Fresh fruit, mixed nuts, or vegetable sticks with guacamole"
         }
       },
-      "exercise_plan": {
-        "cardio": "30 minutes of brisk walking, cycling, or swimming 5 times per week",
-        "strength_training": "2 sessions per week (bodyweight exercises, resistance bands, or weights)",
-        "flexibility": "Daily stretching or yoga for 10-15 minutes",
-        "daily_tips": [
-          "Take the stairs instead of the elevator",
-          "Park farther away to increase walking",
-          "Stand and move every 30 minutes if desk-bound",
-          "Consider a walking meeting or phone call"
+      "exercise_maintenance": {
+        "weekly_goal": "150 minutes moderate aerobic activity OR 75 minutes vigorous activity PLUS 2 strength sessions (WHO 2020 guidelines)",
+        "current_activities": [
+          "Continue any enjoyable aerobic activities (walking, cycling, swimming)",
+          "Maintain strength training 2x per week for muscle health",
+          "Include flexibility work (stretching, yoga) for mobility",
+          "Consider adding variety to prevent exercise boredom"
+        ],
+        "daily_movement": [
+          "Maintain active lifestyle with regular movement breaks",
+          "Aim for 7,000-10,000 steps daily",
+          "Use stairs when possible",
+          "Consider standing desk or walking meetings"
         ]
       },
-      "lifestyle_changes": [
-        "Manage stress through meditation, deep breathing, or mindfulness practices",
-        "Ensure 7-8 hours of quality sleep per night",
-        "Monitor blood sugar levels if advised by your healthcare provider",
-        "Stay hydrated (aim for 8 glasses of water daily)",
-        "Limit alcohol consumption",
-        "Quit smoking if applicable",
-        "Keep a food and activity journal"
+      "lifestyle_habits": [
+        "Continue quality sleep schedule (7-9 hours per night)",
+        "Practice regular stress management (meditation, hobbies, social connections)",
+        "Maintain alcohol moderation if consumed (≤1 drink/day women, ≤2 drinks/day men)",
+        "Remain tobacco-free or continue cessation efforts",
+        "Nurture social connections and mental well-being",
+        "Stay engaged with regular health education and awareness"
       ],
-      "weight_management": {
-        "goal": "Lose 5-10% of current body weight over 3-6 months",
-        "approach": "Combine calorie reduction (500-750 cal/day deficit) with increased physical activity",
-        "tracking": "Monitor weight weekly and measurements monthly"
-      },
-      "when_to_seek_help": [
-        "Excessive thirst and frequent urination",
-        "Unexplained weight loss",
-        "Extreme fatigue",
-        "Blurred vision",
-        "Slow-healing wounds or frequent infections",
-        "Tingling or numbness in hands or feet"
-      ]
+      "screening_schedule": {
+        "blood_glucose": "Every 3 years if no risk factors present",
+        "blood_pressure": "At least every 2 years if normal (<120/80 mmHg)",
+        "cholesterol": "Every 4-6 years for adults with normal levels",
+        "comprehensive_exam": "Annual wellness visit with healthcare provider"
+      }
     }
   },
   "LOW_RISK": {
-    "title": "Low Diabetes Risk - Maintenance Recommended",
-    "summary": "Your results indicate low current risk for diabetes. Continue healthy habits and maintain regular screening.",
+    "title": "Good Health Status - Low Diabetes Risk",
+    "summary": "Your results indicate low current risk for diabetes. Maintain your healthy habits and stay vigilant with regular monitoring to keep risk levels minimal.",
     "urgency": "low",
     "short_checklist": [
-      "Continue regular health screening every 1-3 years depending on age and family history",
-      "Maintain a balanced diet with lean protein, fiber-rich carbohydrates, and vegetables",
-      "Keep physically active with 150 minutes of moderate aerobic activity per week",
-      "Monitor weight and avoid significant weight gain",
-      "Stay informed about diabetes risk factors and symptoms"
+      "Schedule health screening every 2-3 years depending on age (ADA guidelines)",
+      "Maintain a balanced diet with emphasis on fiber-rich foods and lean proteins",
+      "Ensure at least 150 minutes of moderate physical activity weekly",
+      "Monitor weight trends and avoid significant weight gain",
+      "Be aware of diabetes symptoms and family history risk factors"
     ],
     "detail": {
-      "prevention_tips": [
-        "Annual comprehensive health check-up",
-        "Monitor family history and inform healthcare provider",
-        "Maintain healthy body weight (BMI 18.5-24.9)",
-        "Regular blood pressure and cholesterol checks",
-        "Stay up-to-date with health screenings"
+      "medical_tests": [
+        "Fasting blood glucose or HbA1c every 2-3 years",
+        "Annual blood pressure and cholesterol monitoring",
+        "Comprehensive metabolic panel during annual check-up",
+        "Consider prediabetes screening if age 35+ (ADA 2024 recommendations)"
       ],
       "diet_maintenance": {
-        "principles": "Balanced nutrition with variety, moderation, and consistency",
-        "macronutrient_balance": "45-65% carbs (complex), 20-35% fat (healthy), 10-35% protein",
+        "principles": "Focus on balanced nutrition with variety, moderation, and consistency per ADA guidelines",
+        "macronutrient_balance": "45-65% complex carbohydrates, 20-35% healthy fats, 10-35% protein",
+        "key_recommendations": [
+          "Prioritize whole grains over refined carbohydrates",
+          "Include vegetables at every meal",
+          "Choose lean protein sources",
+          "Limit sugary beverages and processed snacks",
+          "Practice mindful eating and portion awareness"
+        ],
         "sample_day": {
-          "breakfast": "Whole grain toast with avocado and poached egg",
-          "lunch": "Mediterranean bowl with chickpeas, vegetables, and olive oil",
+          "breakfast": "Whole grain toast with avocado and poached egg, side of berries",
+          "lunch": "Mediterranean bowl with chickpeas, vegetables, feta, and olive oil",
           "dinner": "Stir-fried tofu or chicken with brown rice and mixed vegetables",
-          "snacks": "Fresh fruit, nuts, or vegetable sticks"
+          "snacks": "Fresh fruit, Greek yogurt, nuts, or vegetable sticks"
         }
       },
       "exercise_maintenance": {
         "weekly_goal": "150 minutes moderate aerobic activity PLUS 2 strength training sessions",
-        "examples": [
+        "recommended_activities": [
           "Brisk walking, jogging, or cycling",
           "Swimming or water aerobics",
           "Dancing or group fitness classes",
-          "Yoga or Pilates",
-          "Recreational sports (tennis, basketball)"
-        ]
+          "Yoga or Pilates for flexibility",
+          "Recreational sports (tennis, basketball, hiking)"
+        ],
+        "importance": "Regular exercise improves insulin sensitivity and helps maintain healthy weight"
       },
       "lifestyle_habits": [
         "Maintain consistent sleep schedule (7-9 hours nightly)",
-        "Practice stress management techniques",
-        "Limit alcohol to moderate levels (if consumed)",
-        "Avoid smoking and secondhand smoke",
-        "Stay socially connected and mentally active"
+        "Practice stress reduction techniques (meditation, deep breathing)",
+        "Limit alcohol to moderate levels if consumed",
+        "Avoid smoking and secondhand smoke exposure",
+        "Stay socially connected and mentally active",
+        "Track health metrics periodically (weight, blood pressure)"
       ],
       "screening_schedule": {
         "under_35": "Every 3 years if no risk factors",
-        "35_to_44": "Every 2-3 years",
+        "35_to_44": "Every 2-3 years (ADA recommends starting at age 35)",
         "45_and_above": "Every 1-2 years",
         "with_risk_factors": "Annually or as advised by healthcare provider"
+      }
+    }
+  },
+  "MODERATE_RISK": {
+    "title": "Attention Needed - Moderate Diabetes Risk",
+    "summary": "Your results indicate moderate risk for developing diabetes. Proactive lifestyle changes and closer medical monitoring are recommended to prevent progression.",
+    "urgency": "moderate",
+    "short_checklist": [
+      "Schedule a fasting blood glucose and HbA1c test within the next month",
+      "Begin structured lifestyle modification with focus on diet and exercise",
+      "Aim for 5-7% body weight loss if overweight (proven to reduce risk by 58%)",
+      "Increase physical activity to at least 150 minutes moderate intensity weekly",
+      "Consult with healthcare provider about prediabetes prevention programs"
+    ],
+    "detail": {
+      "medical_tests": [
+        "Fasting blood glucose test (normal: <100 mg/dL)",
+        "HbA1c test (prediabetes: 5.7-6.4%, normal: <5.7%)",
+        "Oral Glucose Tolerance Test (OGTT) if indicated",
+        "Lipid panel for cardiovascular risk assessment",
+        "Blood pressure monitoring (target: <130/80 mmHg)"
+      ],
+      "diet_guidelines": {
+        "key_changes": [
+          "Reduce refined carbohydrates and added sugars by 50%",
+          "Increase fiber intake to 25-30g daily",
+          "Choose low glycemic index foods",
+          "Practice portion control using plate method (½ vegetables, ¼ protein, ¼ carbs)",
+          "Limit saturated fats; replace with unsaturated fats"
+        ],
+        "foods_to_reduce": [
+          "White bread, white rice, and refined pasta",
+          "Sugary beverages including fruit juices",
+          "Processed snacks and baked goods",
+          "Fried foods and high-fat dairy",
+          "Red meat (limit to 2-3 servings per week)"
+        ],
+        "foods_to_increase": [
+          "Non-starchy vegetables (leafy greens, broccoli, peppers)",
+          "Whole grains (brown rice, quinoa, whole wheat, oats)",
+          "Lean proteins (fish, chicken, legumes, tofu)",
+          "Healthy fats (olive oil, nuts, avocado, seeds)",
+          "Berries and other low-glycemic fruits"
+        ],
+        "sample_meals": {
+          "breakfast": "Steel-cut oatmeal with walnuts, cinnamon, and fresh berries",
+          "lunch": "Large salad with grilled chicken, mixed vegetables, and olive oil dressing",
+          "dinner": "Baked salmon with quinoa and roasted vegetables",
+          "snacks": "Handful of almonds, cucumber with hummus, or Greek yogurt"
+        }
+      },
+      "exercise_plan": {
+        "aerobic": "Build up to 150+ minutes per week of moderate activity (brisk walking, cycling, swimming)",
+        "strength": "Add 2 resistance training sessions per week (research shows this improves insulin sensitivity)",
+        "progression": "If new to exercise, start with 10-minute sessions and gradually increase",
+        "daily_habits": [
+          "Take a 10-15 minute walk after meals (reduces blood sugar spikes)",
+          "Use stairs instead of elevators",
+          "Stand and move every 30 minutes if sedentary",
+          "Consider fitness tracker to monitor daily activity"
+        ]
+      },
+      "lifestyle_changes": [
+        "Join a structured diabetes prevention program if available (CDC's National DPP)",
+        "Improve sleep quality: aim for 7-8 hours, consistent schedule",
+        "Manage stress through meditation, yoga, or counseling",
+        "Limit alcohol consumption (increases diabetes risk)",
+        "Quit smoking if applicable (smoking increases diabetes risk by 30-40%)",
+        "Consider working with a registered dietitian for personalized guidance",
+        "Track meals and physical activity in a journal or app"
+      ],
+      "weight_management": {
+        "goal": "Achieve 5-7% body weight loss over 6 months (reduces diabetes risk by 58% per DPP study)",
+        "approach": "Combine modest calorie reduction (500-750 cal/day deficit) with increased activity",
+        "monitoring": "Weigh weekly, track waist circumference monthly"
+      },
+      "when_to_contact_doctor": [
+        "Fasting blood glucose results above 100 mg/dL",
+        "HbA1c results 5.7% or higher",
+        "New symptoms such as increased thirst or frequent urination",
+        "Difficulty achieving weight loss despite efforts",
+        "Family history of diabetes in first-degree relatives"
+      ]
+    }
+  },
+  "HIGH_RISK": {
+    "title": "High Diabetes Risk Detected",
+    "summary": "Your results indicate elevated risk for diabetes. Immediate lifestyle modifications, medical consultation, and close monitoring are strongly recommended.",
+    "urgency": "high",
+    "short_checklist": [
+      "Schedule fasting blood glucose and HbA1c test within 2 weeks (priority)",
+      "Eliminate sugary beverages and significantly reduce refined carbohydrates starting today",
+      "Begin 30 minutes of brisk walking 5 times per week plus 2 resistance training sessions",
+      "Target 7-10% body weight reduction within 6 months if overweight",
+      "Seek medical evaluation to discuss metformin for diabetes prevention (per ADA 2024 guidelines)"
+    ],
+    "detail": {
+      "medical_tests": [
+        "Fasting blood glucose test (urgent if symptomatic)",
+        "HbA1c (glycated hemoglobin) test",
+        "Oral Glucose Tolerance Test (2-hour OGTT)",
+        "Comprehensive lipid panel (cholesterol and triglycerides)",
+        "Blood pressure monitoring (target <130/80 mmHg)",
+        "Kidney function tests (creatinine, eGFR, urine albumin)",
+        "Consider C-peptide and fasting insulin if recommended"
+      ],
+      "diet_guidelines": {
+        "foods_to_avoid": [
+          "Sugary beverages (soda, sweetened juices, energy drinks, sweet tea)",
+          "Refined carbohydrates (white bread, white rice, pastries, crackers)",
+          "Processed and ultra-processed foods",
+          "Fried foods and foods high in saturated fat",
+          "High-fat dairy products and cream-based sauces",
+          "Red meat (limit to once per week) and processed meats"
+        ],
+        "foods_to_include": [
+          "Non-starchy vegetables (fill half your plate): spinach, kale, broccoli, peppers, tomatoes",
+          "Whole grains (quarter plate): brown rice, quinoa, oats, whole wheat pasta",
+          "Lean proteins: grilled fish, chicken breast, legumes, tofu, eggs",
+          "Healthy fats: extra virgin olive oil, avocado, nuts, seeds",
+          "High-fiber foods: beans, lentils, vegetables, berries"
+        ],
+        "sample_meals": {
+          "breakfast": "Steel-cut oatmeal with berries, ground flaxseed, and a sprinkle of cinnamon (no added sugar)",
+          "mid_morning_snack": "Plain Greek yogurt with walnuts",
+          "lunch": "Grilled chicken salad with mixed greens, cherry tomatoes, cucumbers, chickpeas, and olive oil-lemon dressing",
+          "afternoon_snack": "Carrot and celery sticks with hummus",
+          "dinner": "Baked salmon with quinoa and roasted Mediterranean vegetables (zucchini, bell peppers, onions)",
+          "evening": "Small handful of almonds or herbal tea (chamomile, green tea)"
+        }
+      },
+      "exercise_plan": {
+        "cardio": "30+ minutes of moderate-intensity exercise 5 times per week (brisk walking, cycling, swimming, elliptical)",
+        "strength_training": "2-3 sessions per week (bodyweight exercises, resistance bands, or weights)",
+        "flexibility": "Daily stretching or yoga for 10-15 minutes",
+        "daily_tips": [
+          "Take a 15-minute walk after each meal (proven to reduce post-meal glucose spikes)",
+          "Always take the stairs instead of the elevator",
+          "Park farther away to increase daily walking",
+          "Stand and move every 30 minutes if desk-bound",
+          "Consider walking meetings or phone calls",
+          "Use a pedometer/fitness tracker with goal of 10,000 steps daily"
+        ]
+      },
+      "lifestyle_changes": [
+        "Enroll in a structured diabetes prevention program (CDC's National DPP proven effective)",
+        "Prioritize stress management: daily meditation, deep breathing, or yoga",
+        "Ensure 7-8 hours of quality sleep per night (poor sleep linked to insulin resistance)",
+        "Begin blood glucose monitoring if advised by your healthcare provider",
+        "Stay well-hydrated (aim for 8+ glasses of water daily)",
+        "Limit alcohol strictly (maximum 1 drink/day women, 2 drinks/day men)",
+        "Quit smoking immediately if applicable (critical for diabetes prevention)",
+        "Keep a detailed food and activity journal or use an app"
+      ],
+      "weight_management": {
+        "goal": "Lose 7-10% of current body weight over 3-6 months (per ADA recommendations)",
+        "approach": "Combine calorie reduction (500-750 cal/day deficit) with 250+ minutes weekly exercise",
+        "tracking": "Weigh yourself weekly at same time; measure waist circumference monthly",
+        "professional_support": "Consider consultation with registered dietitian and certified personal trainer"
+      },
+      "pharmacological_options": {
+        "metformin": "Discuss with healthcare provider - ADA 2024 guidelines recommend metformin for high-risk individuals (BMI ≥35, age 25-59, history of gestational diabetes, or rising HbA1c despite lifestyle changes)",
+        "note": "Medication is supplement to, not replacement for, lifestyle modifications"
+      },
+      "when_to_seek_help": [
+        "Excessive thirst (polydipsia) and frequent urination (polyuria)",
+        "Unexplained weight loss despite normal eating",
+        "Extreme fatigue or weakness",
+        "Blurred vision or vision changes",
+        "Slow-healing wounds or frequent infections",
+        "Tingling, numbness, or burning in hands or feet",
+        "Recurrent skin or yeast infections"
+      ]
+    }
+  },
+  "VERY_HIGH_RISK": {
+    "title": "Critical Alert - Very High Diabetes Risk",
+    "summary": "Your results indicate very high risk for diabetes. Urgent medical evaluation and aggressive intervention are required. Please consult a healthcare provider immediately.",
+    "urgency": "critical",
+    "short_checklist": [
+      "URGENT: Schedule appointment with healthcare provider within this week for comprehensive evaluation",
+      "Get fasting blood glucose and HbA1c tested immediately to rule out existing diabetes",
+      "Begin intensive lifestyle changes TODAY: eliminate all sugary drinks and processed foods",
+      "Discuss metformin therapy with your doctor (strongly recommended per ADA 2024 for very high-risk individuals)",
+      "If experiencing symptoms (excessive thirst, frequent urination, unexplained weight loss), seek same-day medical care"
+    ],
+    "detail": {
+      "medical_tests": [
+        "URGENT: Fasting blood glucose and HbA1c (to diagnose diabetes or prediabetes)",
+        "Oral Glucose Tolerance Test (2-hour OGTT) for definitive assessment",
+        "Fasting insulin and C-peptide levels (assess insulin resistance)",
+        "Complete metabolic panel including kidney function (creatinine, BUN, eGFR)",
+        "Lipid panel (total cholesterol, LDL, HDL, triglycerides)",
+        "Blood pressure assessment and monitoring",
+        "Urine microalbumin test (early kidney damage screening)",
+        "Liver function tests (AST, ALT - fatty liver is linked to diabetes risk)",
+        "Consider referral to endocrinologist or diabetes specialist"
+      ],
+      "immediate_actions": [
+        "STOP consuming all sugary beverages immediately (soda, juice, sweetened coffee/tea, sports drinks)",
+        "Remove refined carbohydrates from your diet starting today",
+        "Begin daily physical activity even if just 10-15 minute walks after meals",
+        "Schedule blood tests within the next 3-5 days",
+        "Set up appointment with healthcare provider for diabetes risk assessment"
+      ],
+      "diet_guidelines": {
+        "critical_eliminations": [
+          "ALL sugary beverages - switch to water, unsweetened tea, black coffee",
+          "White bread, white rice, regular pasta - switch to whole grain alternatives",
+          "Pastries, cookies, cakes, candy, ice cream - eliminate completely",
+          "Fried foods, fast food, ultra-processed snacks",
+          "Processed meats (bacon, sausage, deli meats)",
+          "Alcohol - eliminate or strictly limit during this critical period"
+        ],
+        "essential_additions": [
+          "Water as primary beverage (aim for 10+ glasses daily)",
+          "Non-starchy vegetables at EVERY meal (goal: half of each plate)",
+          "High-fiber foods (beans, lentils, vegetables - 30+ grams fiber daily)",
+          "Lean proteins at each meal (fish, skinless poultry, legumes, tofu)",
+          "Small portions of whole grains only (steel-cut oats, quinoa, brown rice)",
+          "Healthy fats in moderation (olive oil, avocado, nuts)"
+        ],
+        "sample_meals": {
+          "breakfast": "Vegetable omelet (2 eggs with spinach, tomatoes, onions) with 1/4 avocado - NO toast",
+          "mid_morning": "10-12 raw almonds with cucumber slices",
+          "lunch": "Large salad with grilled salmon or chicken, olive oil and lemon dressing, 1/2 cup chickpeas",
+          "afternoon": "Celery sticks with 2 tablespoons natural almond butter",
+          "dinner": "Grilled fish or chicken with roasted non-starchy vegetables (broccoli, zucchini, cauliflower) - no starchy sides",
+          "evening": "Herbal tea only (no snacking); if hungry, small handful of nuts"
+        }
+      },
+      "exercise_plan": {
+        "immediate_start": "Begin TODAY with a 10-15 minute walk after each meal (reduces post-meal glucose by 20-30%)",
+        "weekly_target": "Build to 300 minutes of moderate activity per week within 4-6 weeks",
+        "strength_training": "3 sessions per week - improves insulin sensitivity significantly",
+        "high_priority_activities": [
+          "Post-meal walks are non-negotiable (10-15 min after each meal)",
+          "Morning exercise on empty stomach may help metabolic health",
+          "Swimming or water aerobics (low-impact but highly effective)",
+          "Stationary cycling if joint issues",
+          "Resistance training with bands or light weights"
+        ],
+        "sedentary_reduction": [
+          "Set timer to stand and move every 20-30 minutes",
+          "Consider standing desk or treadmill desk",
+          "Take all phone calls while walking",
+          "Replace 1 hour of daily sitting with light activity"
+        ]
+      },
+      "lifestyle_interventions": [
+        "Enroll IMMEDIATELY in diabetes prevention program (CDC National DPP or equivalent)",
+        "Consider intensive medical nutrition therapy with registered dietitian",
+        "Prioritize sleep: 7-8 hours minimum, consistent schedule (sleep deprivation worsens insulin resistance)",
+        "Begin blood glucose monitoring at home if recommended by provider",
+        "Aggressive stress management: daily meditation, yoga, or counseling",
+        "Complete smoking cessation if applicable (smoking increases diabetes complications dramatically)",
+        "Eliminate alcohol completely during initial intervention period",
+        "Join support group for diabetes prevention or weight management"
+      ],
+      "weight_management": {
+        "goal": "Immediate target: 10-15% body weight loss over 6-12 months (critical for risk reduction)",
+        "approach": "Very low calorie options may be discussed with physician; aim for 750-1000 cal/day deficit with medical supervision",
+        "monitoring": "Daily weigh-ins initially; weekly measurements thereafter",
+        "professional_team": "Work with endocrinologist, registered dietitian, and certified diabetes educator"
+      },
+      "pharmacological_interventions": {
+        "metformin": "Strongly recommended for very high-risk individuals per ADA 2024 guidelines - discuss with provider immediately",
+        "other_options": "Healthcare provider may discuss GLP-1 receptor agonists or other medications for weight loss and glucose control",
+        "note": "Medications work best in combination with aggressive lifestyle changes"
+      },
+      "cardiovascular_risk": {
+        "importance": "Prediabetes and diabetes dramatically increase heart disease risk",
+        "actions": [
+          "Blood pressure target: <130/80 mmHg",
+          "Discuss statin therapy for cholesterol management with provider",
+          "Consider low-dose aspirin if recommended by cardiologist",
+          "Monitor for signs of heart disease"
+        ]
+      },
+      "warning_signs_seek_immediate_care": [
+        "URGENT: Excessive thirst with frequent urination (may indicate diabetes onset)",
+        "URGENT: Unexplained weight loss despite eating normally",
+        "URGENT: Extreme fatigue that doesn't improve with rest",
+        "Blurred or changing vision",
+        "Slow-healing cuts, wounds, or frequent infections",
+        "Numbness, tingling, or burning in hands or feet",
+        "Persistent nausea or vomiting",
+        "Fruity-smelling breath (sign of diabetic ketoacidosis - emergency)",
+        "Confusion or difficulty concentrating"
+      ],
+      "follow_up_schedule": {
+        "blood_glucose_testing": "Repeat in 1-2 weeks if initial test indicates prediabetes",
+        "medical_appointments": "Follow up with provider within 2-4 weeks of initial evaluation",
+        "ongoing_monitoring": "HbA1c every 3 months during intensive intervention period",
+        "specialist_referral": "Consider endocrinologist if no improvement after 3 months of intervention"
       }
     }
   }

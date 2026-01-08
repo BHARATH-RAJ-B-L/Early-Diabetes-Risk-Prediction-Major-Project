@@ -271,7 +271,56 @@ Report End
 
     if (!result) return null;
 
-    const isHighRisk = result.risk_level === 'HIGH_RISK';
+    // Determine risk level styling and display
+    const getRiskDisplay = () => {
+        switch (result.risk_level) {
+            case 'VERY_LOW_RISK':
+                return {
+                    color: 'bg-emerald-100 text-emerald-700',
+                    icon: <CheckCircle2 className="w-6 h-6" />,
+                    label: 'VERY LOW RISK',
+                    isElevated: false
+                };
+            case 'LOW_RISK':
+                return {
+                    color: 'bg-green-100 text-green-700',
+                    icon: <CheckCircle2 className="w-6 h-6" />,
+                    label: 'LOW RISK',
+                    isElevated: false
+                };
+            case 'MODERATE_RISK':
+                return {
+                    color: 'bg-yellow-100 text-yellow-700',
+                    icon: <AlertTriangle className="w-6 h-6" />,
+                    label: 'MODERATE RISK',
+                    isElevated: true
+                };
+            case 'HIGH_RISK':
+                return {
+                    color: 'bg-orange-100 text-orange-700',
+                    icon: <AlertTriangle className="w-6 h-6" />,
+                    label: 'HIGH RISK',
+                    isElevated: true
+                };
+            case 'VERY_HIGH_RISK':
+                return {
+                    color: 'bg-red-100 text-red-700',
+                    icon: <AlertTriangle className="w-6 h-6" />,
+                    label: 'CRITICAL - VERY HIGH RISK',
+                    isElevated: true
+                };
+            default:
+                return {
+                    color: 'bg-gray-100 text-gray-700',
+                    icon: <CheckCircle2 className="w-6 h-6" />,
+                    label: result.risk_level.replace(/_/g, ' '),
+                    isElevated: false
+                };
+        }
+    };
+
+    const riskDisplay = getRiskDisplay();
+    const isHighRisk = riskDisplay.isElevated;
 
     return (
         <div className="container mx-auto px-6 py-12">
@@ -288,15 +337,9 @@ Report End
                 {/* Header */}
                 <div className="text-center">
                     <h1 className="text-4xl font-bold mb-4">Your Risk Assessment</h1>
-                    <div className={`inline-flex items-center space-x-2 px-6 py-3 rounded-full ${isHighRisk
-                        ? 'bg-red-100 text-red-700'
-                        : 'bg-green-100 text-green-700'
-                        }`}>
-                        {isHighRisk ? (
-                            <><AlertTriangle className="w-6 h-6" /><span className="font-bold text-lg">HIGH RISK</span></>
-                        ) : (
-                            <><CheckCircle2 className="w-6 h-6" /><span className="font-bold text-lg">LOW RISK</span></>
-                        )}
+                    <div className={`inline-flex items-center space-x-2 px-6 py-3 rounded-full ${riskDisplay.color}`}>
+                        {riskDisplay.icon}
+                        <span className="font-bold text-lg">{riskDisplay.label}</span>
                     </div>
                 </div>
 
@@ -342,7 +385,7 @@ Report End
                 </div>
 
                 {/* Recommendations */}
-                <RecommendationsCard recommendations={result.recommendations} isHighRisk={isHighRisk} />
+                <RecommendationsCard recommendations={result.recommendations} isHighRisk={isHighRisk} riskLevel={result.risk_level} />
 
                 {/* Download Button */}
                 <div className="flex justify-center">

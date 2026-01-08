@@ -5,9 +5,10 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 interface RecommendationsCardProps {
     recommendations: any;
     isHighRisk: boolean;
+    riskLevel?: string;
 }
 
-const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendations, isHighRisk }) => {
+const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendations, isHighRisk, riskLevel }) => {
     const [expandedSections, setExpandedSections] = useState<string[]>([]);
 
     const toggleSection = (section: string) => {
@@ -18,16 +19,53 @@ const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendatio
         );
     };
 
+    // Determine border color based on risk level
+    const getBorderColor = () => {
+        switch (riskLevel) {
+            case 'VERY_LOW_RISK':
+                return 'border-emerald-500';
+            case 'LOW_RISK':
+                return 'border-green-500';
+            case 'MODERATE_RISK':
+                return 'border-yellow-500';
+            case 'HIGH_RISK':
+                return 'border-orange-500';
+            case 'VERY_HIGH_RISK':
+                return 'border-red-500';
+            default:
+                return isHighRisk ? 'border-red-500' : 'border-green-500';
+        }
+    };
+
+    // Determine checklist number color based on risk level
+    const getChecklistColor = () => {
+        switch (riskLevel) {
+            case 'VERY_LOW_RISK':
+                return 'bg-emerald-500';
+            case 'LOW_RISK':
+                return 'bg-green-500';
+            case 'MODERATE_RISK':
+                return 'bg-yellow-500';
+            case 'HIGH_RISK':
+                return 'bg-orange-500';
+            case 'VERY_HIGH_RISK':
+                return 'bg-red-500';
+            default:
+                return isHighRisk ? 'bg-red-500' : 'bg-green-500';
+        }
+    };
+
     return (
         <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className={`card ${isHighRisk ? 'border-l-4 border-red-500' : 'border-l-4 border-green-500'}`}
+            className={`card border-l-4 ${getBorderColor()}`}
         >
             <div className="mb-6">
                 <h2 className="text-3xl font-bold mb-2">{recommendations.title}</h2>
                 <p className="text-gray-700">{recommendations.summary}</p>
             </div>
+
 
             {/* Short Checklist */}
             <div className="mb-6">
@@ -35,8 +73,7 @@ const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendatio
                 <div className="space-y-2">
                     {recommendations.short_checklist.map((item: string, idx: number) => (
                         <div key={idx} className="flex items-start space-x-3">
-                            <div className={`mt-1 flex-shrink-0 w-6 h-6 rounded-full ${isHighRisk ? 'bg-red-500' : 'bg-green-500'
-                                } flex items-center justify-center text-white text-sm font-bold`}>
+                            <div className={`mt-1 flex-shrink-0 w-6 h-6 rounded-full ${getChecklistColor()} flex items-center justify-center text-white text-sm font-bold`}>
                                 {idx + 1}
                             </div>
                             <p className="text-gray-700">{item}</p>
@@ -74,7 +111,7 @@ const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendatio
                                                 <li key={idx} className="text-gray-700">{item}</li>
                                             ))}
                                         </ul>
-                                    ) : typeof value === 'object' ? (
+                                    ) : typeof value === 'object' && value !== null ? (
                                         <div className="space-y-2">
                                             {Object.entries(value).map(([subKey, subValue]) => (
                                                 <div key={subKey}>
@@ -87,7 +124,7 @@ const RecommendationsCard: React.FC<RecommendationsCardProps> = ({ recommendatio
                                                                 <li key={idx} className="text-gray-700">{item}</li>
                                                             ))}
                                                         </ul>
-                                                    ) : typeof subValue === 'object' ? (
+                                                    ) : typeof subValue === 'object' && subValue !== null ? (
                                                         <div className="ml-4 mt-1 space-y-1">
                                                             {Object.entries(subValue).map(([k, v]) => (
                                                                 <p key={k} className="text-gray-700">

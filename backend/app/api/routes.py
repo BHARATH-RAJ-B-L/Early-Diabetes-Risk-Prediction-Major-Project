@@ -113,9 +113,19 @@ async def predict_diabetes(
             else:
                 probability = outputs.squeeze().item()
         
-        # Determine risk level and label
-        risk_threshold = CONFIG.get('thresholds', {}).get('high_risk_threshold', 0.5)
-        risk_level = "HIGH_RISK" if probability >= risk_threshold else "LOW_RISK"
+        # Determine risk level and label based on probability ranges
+        # 5-tier system: 0-20% (VERY_LOW), 20-40% (LOW), 40-60% (MODERATE), 60-80% (HIGH), 80-100% (VERY_HIGH)
+        if probability < 0.2:
+            risk_level = "VERY_LOW_RISK"
+        elif probability < 0.4:
+            risk_level = "LOW_RISK"
+        elif probability < 0.6:
+            risk_level = "MODERATE_RISK"
+        elif probability < 0.8:
+            risk_level = "HIGH_RISK"
+        else:
+            risk_level = "VERY_HIGH_RISK"
+        
         label = "Positive" if probability >= 0.5 else "Negative"
         
         # Generate explanations
